@@ -1,0 +1,10 @@
+/* Each background's canvas holds art pixels, scaled up sharp. */
+.elsewhere-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.elsewhere-stage > * {
+  position: absolute;
+  image-rendering: pixelated;
+}
