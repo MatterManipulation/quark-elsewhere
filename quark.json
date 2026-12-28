@@ -1,0 +1,47 @@
+{
+  "id": "elsewhere",
+  "title": "Elsewhere",
+  "version": "0.1.0",
+  "kit": "2026.11.30.14",
+  "description": "Seven animated backgrounds, each a place to look out from through the day.",
+  "backgrounds": [
+    {
+      "name": "far-shore",
+      "title": "Far shore"
+    },
+    {
+      "name": "cloud-sea",
+      "title": "Cloud sea"
+    },
+    {
+      "name": "under-the-ice",
+      "title": "Under the ice"
+    },
+    {
+      "name": "black-hole",
+      "title": "Black hole"
+    },
+    {
+      "name": "earthrise",
+      "title": "Earthrise"
+    },
+    {
+      "name": "hot-spring",
+      "title": "Hot spring"
+    },
+    {
+      "name": "sun",
+      "title": "Sun"
+    }
+  ],
+  "guides": [
+    {
+      "title": "Choose one",
+      "body": "Settings → Appearance → **Background**. Each paints itself from the theme you pick, so it changes with it."
+    },
+    {
+      "title": "Worth looking up for",
+      "body": "Around **17:00**, Black hole's galaxy closes into a ring, the Earth covers the Sun in Earthrise, and an arch tears free of the Sun.\n\nEvery half hour something huge swims past Under the ice. About every 20 minutes Hot spring's geyser goes up."
+    }
+  ]
+}
